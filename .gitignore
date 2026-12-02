@@ -1,0 +1,8 @@
+/target/
+/.wallet-tools/
+/.idea/
+/.vscode/
+*.iml
+.env
+.env.*
+*.log
